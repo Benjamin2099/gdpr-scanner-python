@@ -1,0 +1,44 @@
+# Enterprise configuration (offline / on‑prem)
+app:
+  title: "DSGVO Scanner (Enterprise)"
+  listen_host: "0.0.0.0"
+  web_port: 8501
+  api_port: 8080
+  mask_values: true
+  show_context: true
+  confidence_threshold: 0.8
+  allow_file_types: ["txt", "csv", "json", "docx", "pdf"]
+  reports_dir: "reports"
+  logs_dir: "logs"
+
+security:
+  # Passwords are PBKDF2-HMAC-SHA256 hashes with random salt (format: iterations$salt$hash)
+  # To quickly test: username "admin", password "Gdpr2025!"
+  users:
+    - username: "admin"
+      role: "admin"
+      password_hash: "390000$574c4bf4d3f75d0215d0fe4abc5566ad$ff16ade231faa84acfb6d6bf6a64f090014b1136f00d631b128d22c26007bffa"
+    - username: "auditor"
+      role: "auditor"
+      password_hash: "390000$abcdef0123456789$2a2d1db32a5b8c6f2a03b7d6a3c4d2e1b5d9a9f1a2b3c4d5e6f7a8b9c0d1e2f3"
+    - username: "user"
+      role: "user"
+      password_hash: "390000$0123456789abcdef$8b2d3c4e5f61728394a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7"
+
+audit:
+  enabled: true
+  file: "logs/audit.log"
+  rotate: true
+  retention: "14 days"
+
+patterns:
+  # Example of enabling/disabling patterns and overriding risk/confidence
+  overrides:
+    email:
+      enabled: true
+    phone_de:
+      enabled: true
+    iban:
+      enabled: true
+    ip_address:
+      enabled: true

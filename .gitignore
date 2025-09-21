@@ -1,1 +1,71 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual envs
 .venv/
+venv/
+ENV/
+env/
+
+# Packaging / locks
+poetry.lock
+Pipfile.lock
+
+# --- Project runtime ---
+*.log
+*.sqlite3
+instance/
+.cache/
+.tmp/
+tmp/
+
+# Jupyter / experiments
+.ipynb_checkpoints/
+*.ipynb
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type checking / linters
+.mypy_cache/
+.pytype/
+.pyre/
+.ruff_cache/
+
+# Streamlit
+.streamlit/
+**/.streamlit/secrets.toml
+
+# Env/Secrets (niemals committen)
+.env
+.env.*
+*.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.code-workspace
+
+# Data & models (falls lokal)
+data/
+datasets/
+models/
+artifacts/
+
+# Node (falls Fro

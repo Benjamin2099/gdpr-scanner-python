@@ -1,0 +1,33 @@
+{
+  "verzeichnis_der_verarbeitungstaetigkeiten": {
+    "erstellt_am": "2025-09-12T00:59:27.713527",
+    "verantwortlicher": "[Zu ergänzen]",
+    "datenschutzbeauftragter": "[Zu ergänzen]",
+    "verarbeitungen": [
+      {
+        "name": "Verarbeitung von E-Mail-Adresse",
+        "zweck": "[Zu spezifizieren]",
+        "kategorien_personenbezogener_daten": [
+          "E-Mail-Adresse"
+        ],
+        "betroffene_datensaetze": 1,
+        "risikobewertung": "medium",
+        "rechtsgrundlage": "Art. 4 Nr. 1 DSGVO",
+        "loeschfrist": "[Zu definieren]",
+        "sicherheitsmassnahmen": "Gem. Art. 32 DSGVO"
+      },
+      {
+        "name": "Verarbeitung von Deutsche Telefonnummer",
+        "zweck": "[Zu spezifizieren]",
+        "kategorien_personenbezogener_daten": [
+          "Deutsche Telefonnummer"
+        ],
+        "betroffene_datensaetze": 1,
+        "risikobewertung": "medium",
+        "rechtsgrundlage": "Art. 6 DSGVO",
+        "loeschfrist": "[Zu definieren]",
+        "sicherheitsmassnahmen": "Gem. Art. 32 DSGVO"
+      }
+    ]
+  }
+}
